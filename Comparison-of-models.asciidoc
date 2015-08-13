@@ -1,0 +1,4 @@
+The jjmTest repository was established to evaluate differences (and similarities!) with the multi-stock version of the jack mackerel code and the standard one-stock version. The following wiki is intended to detail steps needed to test.
+
+. Ensure that the libraries are available
+. Compile the binary version for your system
